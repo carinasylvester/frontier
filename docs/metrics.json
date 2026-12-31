@@ -1,0 +1,65 @@
+[
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cls": 0.00009441452968267747,
+    "lcp": 188,
+    "resources": 18,
+    "bytes": 1715352
+  },
+  {
+    "name": "tablet",
+    "width": 820,
+    "height": 1100,
+    "cls": 0,
+    "lcp": 92,
+    "resources": 18,
+    "bytes": 1327666
+  },
+  {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "cls": 0,
+    "lcp": 84,
+    "resources": 18,
+    "bytes": 1327666
+  },
+  {
+    "name": "map",
+    "width": 1340,
+    "height": 1320,
+    "cls": 0.00007354411451688302,
+    "lcp": 448,
+    "resources": 11,
+    "bytes": 939460
+  },
+  {
+    "name": "yosemite",
+    "width": 1440,
+    "height": 1080,
+    "cls": 0.00040345653225201477,
+    "lcp": 464,
+    "resources": 13,
+    "bytes": 1479399
+  },
+  {
+    "name": "prints",
+    "width": 1440,
+    "height": 1160,
+    "cls": 0.000053821549105004784,
+    "lcp": 412,
+    "resources": 46,
+    "bytes": 1746755
+  },
+  {
+    "name": "guide",
+    "width": 1366,
+    "height": 1150,
+    "cls": 0.00021354201278058003,
+    "lcp": 424,
+    "resources": 28,
+    "bytes": 1799284
+  }
+]

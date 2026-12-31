@@ -1,0 +1,662 @@
+.comparison .heading {
+  margin-bottom: 26px;
+}
+.compareBar {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 22px;
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+.compareBar .row {
+  gap: 22px;
+}
+.compareBar .row a,
+.officialLinks a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.compareBar strong {
+  font:
+    600 12px Menlo,
+    monospace;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.compareBar .row > button:not(.btn) {
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.chooser {
+  padding: 0;
+  width: min(92vw, 490px);
+  max-height: 94svh;
+  background: var(--paper);
+  color: inherit;
+  border: 0;
+  border-radius: 6px;
+}
+.chooser::backdrop {
+  background: #0a241dad;
+}
+body:has(.chooser[open]) {
+  overflow: hidden;
+}
+.chooser > div {
+  padding: 20px;
+}
+.chooser .between button,
+.panTable button {
+  width: 44px;
+  height: 44px;
+}
+.chooser ul {
+  list-style: none;
+  padding: 5px;
+  margin: 12px -5px 0;
+  overflow: auto;
+  max-height: min(420px, 55svh);
+}
+.chooser li button {
+  padding: 12px 0;
+  text-align: left;
+  width: 100%;
+  border-bottom: 1px solid var(--line);
+  gap: 15px;
+}
+.chooser li button span {
+  flex: 1;
+}
+.chooser li button img {
+  width: 68px;
+  height: 48px;
+}
+.chooser small {
+  font-size: 10px;
+  margin-top: 3px;
+}
+.suggest {
+  margin: 52px 0 32px;
+}
+.suggest .grid button,
+.suggest span,
+.suggest .grid button div {
+  display: flex;
+  width: 100%;
+}
+.suggest .grid button {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 15px;
+}
+.suggest .grid button div {
+  gap: 2px;
+}
+.suggest img {
+  width: calc(50% - 1px);
+  aspect-ratio: 1/1.15;
+}
+.suggest span {
+  font: 600 23px var(--serif);
+  align-items: center;
+  text-align: left;
+  justify-content: space-between;
+}
+.compare {
+  container-type: inline-size;
+}
+.compare table {
+  table-layout: fixed;
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.compare table.count3 {
+  min-width: 760px;
+}
+.compare table.count4 {
+  min-width: 980px;
+}
+.compare th,
+.compare td {
+  padding: 16px clamp(10px, 1.35vw, 26px);
+  vertical-align: middle;
+  font-size: 16px;
+  line-height: 1.42;
+  overflow-wrap: anywhere;
+}
+.compare tr > :first-child {
+  width: clamp(155px, 16cqw, 235px);
+  text-align: left;
+  padding-left: 0;
+}
+.compare thead th {
+  padding: 0 5px 16px;
+  vertical-align: bottom;
+}
+.compare thead th:first-child {
+  padding-left: 0;
+}
+.compare thead th:first-child button {
+  display: block;
+  margin: 8px 0;
+  color: #9b3b16;
+  font-size: 15px;
+  min-height: 36px;
+}
+.compare tbody th {
+  font-size: 15px;
+}
+.compare tbody th small {
+  font-size: 11px;
+  color: #53665e;
+  margin-top: 3px;
+}
+.compare td {
+  border-left: 1px solid var(--line);
+}
+.compare tbody tr:nth-child(even) {
+  background: #eae8da77;
+}
+.compare tbody tr:nth-child(even) th {
+  padding-left: 10px;
+}
+.compare td b {
+  font: 600 clamp(20px, 1.75vw, 30px) var(--serif);
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+.comparePhoto {
+  position: relative;
+}
+.comparePhoto img {
+  height: 100%;
+}
+.comparePhoto a {
+  display: block;
+  height: clamp(180px, 16vw, 270px);
+  background: var(--pine);
+  position: relative;
+  overflow: hidden;
+}
+.count1 .comparePhoto a {
+  height: 270px;
+}
+.comparePhoto a div {
+  position: absolute;
+  inset: 0;
+  color: #fffaf0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: clamp(12px, 1.25vw, 24px);
+  background: linear-gradient(transparent 10%, #0b1f1844 36%, #071c16f5);
+}
+.comparePhoto a:hover div {
+  background-color: #0b261855;
+}
+.comparePhoto small {
+  font-size: 11px;
+  letter-spacing: 0.11em;
+}
+.comparePhoto span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: 600 clamp(22px, 2.15vw, 36px)/1.03 var(--serif);
+  letter-spacing: -0.035em;
+  margin-top: 5px;
+  text-wrap: balance;
+}
+.comparePhoto button {
+  background: #fffaf0;
+  border-radius: 50%;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  box-shadow: 0 2px 7px #10251c27;
+}
+.officialLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+}
+.officialLinks span {
+  font-size: 13px;
+}
+.panTable {
+  display: none;
+}
+.visitation {
+  margin: 60px 0 24px;
+  padding-top: 16px;
+  scroll-margin: 18px;
+}
+.visitation h2 {
+  font-size: clamp(38px, 4vw, 60px);
+  margin-bottom: 0;
+}
+.visitation p {
+  font:
+    16px/1.5 'DM Sans Variable',
+    sans-serif;
+  max-width: 100%;
+}
+.visitation .tabs {
+  width: auto;
+}
+.visitation .tabs button {
+  white-space: nowrap;
+}
+.visitation .select > button {
+  min-height: 50px;
+  min-width: 102px;
+}
+.visitation .select .drop {
+  left: auto;
+  right: 0;
+  min-width: 125px;
+}
+.series {
+  background: #fffaf0;
+  border: 1px solid var(--line);
+  padding: 18px 24px;
+  --readout: 24%;
+}
+.monthPick,
+.spark {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+}
+.monthPick {
+  margin-left: var(--readout);
+}
+.monthPick button {
+  height: 42px;
+  font:
+    600 13px Menlo,
+    monospace;
+  text-transform: uppercase;
+}
+.monthPick span {
+  display: none;
+}
+.monthPick button[aria-pressed='true'] {
+  background: #b64315;
+  color: #fff;
+  border-radius: 3px;
+}
+.seriesRow {
+  display: grid;
+  grid-template-columns: var(--readout) 1fr;
+  align-items: center;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.readout {
+  padding-right: 16px;
+}
+.readout strong {
+  font: 600 clamp(21px, 1.85vw, 30px)/1 var(--serif);
+  letter-spacing: -0.035em;
+}
+.readout small {
+  display: inline-block;
+  font-size: 11px;
+  margin-right: 10px;
+}
+.readout b {
+  font-weight: 650;
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.readout > div {
+  margin-top: 7px;
+}
+.spark {
+  height: 102px;
+  background: repeating-linear-gradient(
+    to top,
+    var(--line),
+    var(--line) 1px,
+    transparent 1px,
+    transparent 33.333%
+  );
+}
+.spark > div {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  cursor: pointer;
+}
+.spark i {
+  width: 60%;
+  max-width: 48px;
+  border-radius: 2px 2px 0 0;
+  transition: height 0.25s;
+}
+.visitation details {
+  margin: 0;
+}
+.visitation summary {
+  display: flex;
+  justify-content: space-between;
+}
+.visitation details[open] svg {
+  transform: rotate(180deg);
+}
+.visitation th,
+.visitation td {
+  text-align: right;
+  min-width: 110px;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.visitation tr > :first-child {
+  position: sticky;
+  left: 0;
+  background: var(--paper);
+  text-align: left;
+  min-width: 70px;
+}
+.visitation tfoot {
+  font-weight: 700;
+}
+.visitation p.sourceNote {
+  font-size: 14px;
+  color: #41554b;
+}
+@media (max-width: 1130px) {
+  .panTable.count4 {
+    display: flex;
+  }
+}
+@media (max-width: 860px) {
+  .panTable.count3 {
+    display: flex;
+  }
+}
+.panTable {
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+@media (max-width: 1000px) {
+  .compare .count3 tr > :first-child,
+  .compare .count4 tr > :first-child {
+    background: var(--paper);
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    width: 124px;
+  }
+  .comparePhoto span {
+    font-size: 21px;
+  }
+  .compare th,
+  .compare td {
+    font-size: 14px;
+    padding: 14px 10px;
+  }
+  .compare .comparePhoto a {
+    height: 192px;
+  }
+  .spark {
+    height: 84px;
+  }
+}
+@media (max-width: 720px) {
+  .compareBar strong {
+    font-size: 11px;
+  }
+  .compareBar .row {
+    gap: 12px;
+    font-size: 14px;
+  }
+  .compareBar .row .btn {
+    padding: 0 10px;
+  }
+  .compareBar .row a svg {
+    display: none;
+  }
+  .compareBar {
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+  }
+  .comparison .heading {
+    margin-bottom: 18px;
+  }
+  .compare tr > :first-child {
+    width: 96px;
+    font-size: 12px;
+  }
+  .compare table.count3 {
+    min-width: 590px;
+  }
+  .compare table.count4 {
+    min-width: 754px;
+  }
+  .compare .count3 tr > :first-child,
+  .compare .count4 tr > :first-child {
+    width: 90px;
+  }
+  .compare thead th:first-child button,
+  .compare thead small {
+    font-size: 11px;
+  }
+  .compare thead th:not(:first-child) {
+    padding: 0 2px 10px;
+  }
+  .comparePhoto a div {
+    padding: 8px;
+  }
+  .comparePhoto a span svg {
+    display: none;
+  }
+  .comparePhoto a small {
+    font-size: 9px;
+  }
+  .comparePhoto a span {
+    font-size: 18px;
+  }
+  .compare thead .comparePhoto a {
+    height: 212px;
+  }
+  .compare td b {
+    font-size: 18px;
+  }
+  .compare tbody tr:nth-child(even) th {
+    padding-left: 0;
+  }
+  .compare tbody td {
+    font-size: 14px;
+    padding: 10px 7px;
+  }
+  .compare tbody th {
+    font-size: 12px;
+  }
+  .compare tbody th small {
+    font-size: 9px;
+  }
+  .compare .officialLinks {
+    font-size: 13px;
+  }
+  .compare .officialLinks a {
+    gap: 3px;
+  }
+  .visitation {
+    margin-top: 32px;
+  }
+  .visitation .tabs button {
+    padding: 8px;
+    font-size: 13px;
+  }
+  .visitation .select > button {
+    min-width: 78px;
+    padding: 0 8px;
+  }
+  .series {
+    padding: 6px;
+    --readout: 0px;
+  }
+  .seriesRow {
+    display: block;
+  }
+  .monthPick button {
+    font-size: 0;
+    gap: 0;
+  }
+  .monthPick span {
+    display: inline;
+    font-size: 13px;
+  }
+  .readout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 5px 16px;
+    padding: 0;
+    gap: 18px;
+  }
+  .readout > div {
+    flex: none;
+    text-align: right;
+    margin: 0;
+  }
+  .readout small {
+    display: block;
+    margin: 0;
+  }
+  .readout b {
+    font-size: 16px;
+  }
+  .visitation .monthPick {
+    position: sticky;
+    top: 0;
+    background: #fffaf0;
+  }
+  .spark i {
+    width: 72%;
+  }
+  .suggest {
+    margin-top: 26px;
+  }
+  .suggest .grid {
+    grid-template-columns: 1fr;
+  }
+  .suggest img {
+    aspect-ratio: 1.4;
+  }
+}
+@media (max-width: 1000px) {
+  .compare table:not(.count1) tr {
+    display: grid;
+    grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr));
+  }
+  .compare table:not(.count1) tr > :first-child {
+    grid-column: 1 / -1;
+    width: 100cqw;
+    position: sticky;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: none;
+    padding: 10px 5px 4px;
+  }
+  .compare table:not(.count1) thead th:first-child {
+    padding-block: 0;
+  }
+  .compare table:not(.count1) tbody td {
+    vertical-align: top;
+    padding-top: 3px;
+  }
+  .compare table:not(.count1) tbody td:nth-child(2) {
+    border-left: 0;
+  }
+  .compare table:not(.count1) tbody th {
+    color: #4b5c50;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.075em;
+  }
+  .compare table:not(.count1) tbody th small {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .compare {
+    scroll-snap-type: x mandatory;
+  }
+  .compare table:not(.count1) {
+    display: block;
+    min-width: 0;
+  }
+  .compare table:not(.count1) thead,
+  .compare table:not(.count1) tbody {
+    display: block;
+  }
+  .compare table.count3 {
+    --n: 3;
+    width: 100%;
+  }
+  .compare table.count4 {
+    --n: 4;
+    width: 133.33333%;
+  }
+  .compare table:not(.count1) thead th:not(:first-child) {
+    scroll-snap-align: start;
+  }
+  .compare table:not(.count1) tbody tr > :first-child {
+    background: transparent;
+  }
+  .compare table:not(.count1) tbody tr:nth-child(even) th {
+    padding-left: 5px;
+  }
+  .panTable.count3 {
+    display: none;
+  }
+}
+@media (max-width: 720px) {
+  .compare table.count3 {
+    width: 150%;
+  }
+  .compare table.count4 {
+    width: 200%;
+  }
+  .panTable.count3 {
+    display: flex;
+  }
+}
+@media (min-width: 1001px) and (max-width: 1130px) {
+  .compare table.count4 {
+    min-width: 100%;
+  }
+  .compare .count4 .comparePhoto span {
+    font-size: 21px;
+  }
+  .panTable.count4 {
+    display: none;
+  }
+}
+.visitation:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+@media (hover: hover) {
+  .monthPick button[aria-pressed='false']:hover,
+  .spark > div:hover {
+    background-color: #cf5a191c;
+  }
+  .spark > div:hover i {
+    outline: 2px solid var(--pine);
+    outline-offset: 2px;
+  }
+}

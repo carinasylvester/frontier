@@ -1,0 +1,249 @@
+.atlas {
+  container-type: inline-size;
+}
+.atlas .scroll {
+  max-height: 76svh;
+}
+.atlas .marker[aria-expanded='true'] {
+  background: var(--pine) !important;
+  box-shadow:
+    0 0 0 4px #f58b45,
+    0 2px 12px #102a2477;
+}
+.atlas .marker:focus-visible {
+  outline-offset: 5px;
+}
+.mapbar {
+  gap: 12px;
+}
+.legend,
+.legend span,
+.legend span:before,
+.peekLinks a,
+.nearby,
+.peekActions button,
+.peekFacts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.legend {
+  gap: 21px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.legend span {
+  gap: 8px;
+}
+.legend span:before {
+  content: '';
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #174936;
+}
+.legend span:nth-child(2):before {
+  background: #285480;
+}
+.legend span:nth-child(3):before {
+  content: '2';
+  width: 20px;
+  height: 20px;
+  color: white;
+  background: #b5431d;
+  font-size: 12px;
+}
+.preview {
+  position: absolute;
+  left: 20px;
+  bottom: 80px;
+  width: 344px;
+  z-index: 3;
+  background: #fffaf0;
+  border-radius: 6px;
+  overflow: auto;
+  max-height: calc(100% - 100px);
+  box-shadow:
+    0 10px 32px #122e2836,
+    0 1px 5px #1029212b;
+  animation: appear 0.18s ease;
+}
+.preview.onRight {
+  right: 20px;
+  left: auto;
+}
+.peekPhoto {
+  position: relative;
+  background: var(--pine);
+}
+.peekPhoto img {
+  height: 176px;
+}
+.peekPhoto a {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #071c16f5, #0c231a85 44%, transparent 87%);
+  color: var(--paper);
+  padding: 18px;
+}
+.peekPhoto a:focus-visible {
+  outline-offset: -4px;
+}
+.peekPhoto a span {
+  font: 600 30px/1.04 var(--serif);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.peekPhoto small {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  margin-bottom: 5px;
+}
+.peekPhoto a:hover svg {
+  transform: translate(2px, -2px);
+}
+.peekClose {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: #fffaf0;
+  color: var(--pine);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  z-index: 1;
+  box-shadow: 0 2px 6px #1113;
+}
+.nearby {
+  background: #f2eddf;
+  align-items: stretch;
+  flex-wrap: wrap;
+  padding: 0 8px;
+}
+.nearby button {
+  font-size: 14px;
+  padding: 8px 10px;
+  min-height: 44px;
+  flex: auto;
+  border-bottom: 3px solid transparent;
+}
+.nearby button[aria-pressed='true'] {
+  color: #933612;
+  border-color: #c9501a;
+}
+.peekFacts {
+  gap: 12px;
+  font:
+    12px Menlo,
+    monospace;
+  color: #445a51;
+  padding: 15px 0 13px;
+  text-transform: uppercase;
+}
+.peekFacts i {
+  width: 4px;
+  height: 4px;
+  background: var(--orange);
+  border-radius: 50%;
+}
+.peekActions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 0 13px 13px;
+}
+.peekActions button {
+  flex-direction: column;
+  gap: 6px;
+  height: 66px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  border-radius: 4px;
+}
+.peekActions svg {
+  width: 19px;
+  height: 19px;
+}
+.peekActions button[aria-pressed='true'] {
+  background: var(--pine);
+  color: white;
+}
+.peekActions button:hover:not(:disabled) {
+  border-color: currentColor;
+}
+.peekLinks {
+  background: var(--pine);
+  justify-content: space-evenly;
+  gap: 4px;
+}
+.peekLinks a {
+  gap: 4px;
+  color: var(--paper);
+  font-size: 13px;
+  min-height: 44px;
+}
+.peekLinks svg {
+  width: 14px;
+}
+.peekLinks a:hover {
+  text-decoration: underline;
+}
+@container (max-width:755px) {
+  .preview {
+    position: static;
+    width: 100%;
+    max-height: none;
+    border-radius: 0;
+    border-top: 1px solid var(--line);
+    box-shadow: none;
+  }
+  .mapbar {
+    justify-content: center;
+    gap: 2px 12px;
+    padding: 7px 10px 12px;
+  }
+  .legend {
+    font-size: 12px;
+    gap: 14px;
+  }
+  .atlas .scroll {
+    max-height: 54svh;
+  }
+  .peekPhoto img {
+    height: 156px;
+  }
+  .peekActions button {
+    font-size: 12px;
+  }
+  .peekLinks a {
+    font-size: 12px;
+  }
+}
+
+.atlas .scroll[data-zoom='1'] {
+  max-height: none;
+}
+.atlas .scroll svg {
+  vertical-align: top;
+}
+.atlas .scroll .marker {
+  transition:
+    transform 0.18s ease,
+    background-color 0.2s;
+}
+@container (min-width:756px) {
+  .atlas .preview {
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-55%);
+    animation: none;
+    max-height: calc(100% - 95px);
+  }
+}
